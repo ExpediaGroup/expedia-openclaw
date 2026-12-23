@@ -2,6 +2,9 @@
   "id": "expedia-openclaw",
   "name": "Expedia Travel",
   "description": "Live hotel, resort, vacation rental, and flight search via Expedia",
+  "homepage": "https://www.expedia.com/",
+  "privacyPolicyUrl": "https://www.expedia.com/legal/privacy",
+  "termsOfServiceUrl": "https://www.expedia.com/product/expedia-openclaw/",
   "skills": ["./skills"],
   "contracts": {
     "tools": [
